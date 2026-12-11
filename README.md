@@ -38,6 +38,21 @@ Designed and implemented an automated IT service management solution using Micro
 4. IT personnel review and address the request.
 5. Automated notifications communicate ticket status changes.
 6. The user receives a confirmation when the ticket is closed.
+```mermaid
+flowchart TD
+    A[Employee submits IT request] --> B[Microsoft SharePoint]
+    B --> C[Power Automate]
+    C --> D[IT Administrator]
+    C --> E[End User]
+    D --> F[New ticket and priority alerts]
+    E --> G[Status and closure notifications]
+    F --> H[Improved service visibility]
+    G --> H
+
+    style B fill:#008577,color:#fff
+    style C fill:#2563eb,color:#fff
+    style H fill:#15803d,color:#fff
+```
 
 ## My Role
 
