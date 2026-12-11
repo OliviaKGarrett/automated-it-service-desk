@@ -5,6 +5,11 @@
 ## Project Overview
 
 Designed and implemented an automated IT service management solution using Microsoft SharePoint and Power Automate to streamline ticket communication, improve operational visibility, and support efficient IT service delivery.
+## Live Project Demonstration
+
+[Launch the Interactive IT Service Desk Dashboard](https://oliviakgarrett.github.io/automated-it-service-desk/dashboard.html)
+
+Explore the interactive dashboard, ticket filtering, service desk metrics, and simulated automated notification workflows using fictional demonstration data.
 
 ## Business Objectives
 
